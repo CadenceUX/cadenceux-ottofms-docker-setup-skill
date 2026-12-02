@@ -5,6 +5,8 @@ container — verified end-to-end on macOS (Apple Silicon) with Docker Desktop.
 
 Built and maintained by [Darrin Southern](https://www.linkedin.com/in/darrin-southern/) from [CadenceUX](https://cadenceux.com.au).
 
+**Learn more:** the posts [FileMaker Server via Linux Docker](https://www.cadenceux.com.au/post/claris-filemaker-server-via-linux-docker) and [FileMaker Developer Skill Collection](https://www.cadenceux.com.au/post/filemaker-developer-skill-collection).
+
 ## What it covers
 
 - Installing OttoFMS via Ottomatic's own installer script, without a working `sudo` in a
