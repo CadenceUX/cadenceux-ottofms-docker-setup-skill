@@ -17,7 +17,7 @@ compatibility: >-
   cadenceux-fms-docker-setup.
 metadata:
   author: Darrin Southern, CadenceUX
-  version: "1.1.3"
+  version: "1.1.4"
 ---
 
 # OttoFMS on Docker — Setup
@@ -30,6 +30,9 @@ which network direction activation actually needs, and a known arm64-specific ve
 
 **Verified environment:** same as the base skill — macOS/Apple Silicon, Docker Desktop, OttoFMS
 4.18.2. Newer builds install with the same script; note the version you get in Step 4's commit.
+OttoFMS on FileMaker Server 26.1.1 (December 2026, the minimum for files hosted for Claris's
+ADK) hasn't been run with this skill yet: check Ottomatic's release notes for 26.1.1 support
+before upgrading FMS under OttoFMS, and upgrade FMS first per **cadenceux-fms-docker-setup**.
 
 ## Verify the prerequisite is actually met — don't assume it from context
 
@@ -167,13 +170,13 @@ covered start-to-finish.
 
 Once per session, on the first request this skill handles: fetch
 `https://github.com/CadenceUX/cadenceux-ottofms-docker-setup-skill/raw/main/VERSION` and compare it with this skill's version
-(1.1.3). If newer, start the answer with:
+(1.1.4). If newer, start the answer with:
 
 > ⚠️ **Skill update available:** this skill is v[installed]; v[latest] is at
 > https://github.com/CadenceUX/cadenceux-ottofms-docker-setup-skill/releases
 
 Skip silently if the fetch fails. If the skill was installed as a plugin, suggest
-`claude plugin update` (or the Plugins page on claude.ai) instead. If `cadenceux-dx` is installed, skip this check: its stack check covers every CadenceUX skill, plus Claris ADK,
+`claude plugin update` (or the Plugins page on claude.ai) instead. If `fmp-dev-orchestrator` (4.0 or later) or the retired `cadenceux-dx` is installed, skip this check: its stack check covers every CadenceUX skill, plus Claris ADK,
 FileMaker Pro and the ADK project.
 
 ## Relationship to other skills

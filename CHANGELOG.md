@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.4] — 2026-12-04
+
+FileMaker Server 26.1.1. No step changes.
+
+### Changed
+
+- "Verified environment": OttoFMS on FileMaker Server 26.1.1 hasn't been run yet; check
+  Ottomatic's release notes for 26.1.1 support first, and upgrade FMS first.
+- The skill update self-check skips when `fmp-dev-orchestrator` 4.0+ is installed; `cadenceux-dx`
+  is retired.
+
 ## [1.1.3] — 2026-11-19
 
 `cadenceux-dx` replaces the retired `fmp-dev-orchestrator`, and Claris's public FileMaker
